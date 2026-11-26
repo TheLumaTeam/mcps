@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "memory",
+  "name": "Memory",
+  "publisher": "Model Context Protocol",
+  "description": "A local knowledge-graph memory.",
+  "category": "developer-tools",
+  "docs_url": "https://github.com/modelcontextprotocol/servers",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ]
+    }
+  ]
+}

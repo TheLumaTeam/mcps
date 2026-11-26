@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "supabase",
+  "name": "Supabase",
+  "publisher": "Supabase",
+  "description": "Manage Supabase projects and databases.",
+  "category": "databases",
+  "docs_url": "https://supabase.com/docs/guides/getting-started/mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Supabase's docs warn about prompt injection from database contents."
+  ],
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.supabase.com/mcp",
+      "headers": {
+        "Authorization": "Bearer {{SUPABASE_ACCESS_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "SUPABASE_ACCESS_TOKEN",
+          "label": "Supabase personal access token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.supabase.com/mcp"
+    }
+  ]
+}

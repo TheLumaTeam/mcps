@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "posthog",
+  "name": "PostHog",
+  "publisher": "PostHog",
+  "description": "Query PostHog analytics, flags and experiments.",
+  "category": "analytics",
+  "docs_url": "https://posthog.com/docs/model-context-protocol",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.posthog.com/mcp",
+      "headers": {
+        "Authorization": "Bearer {{POSTHOG_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "POSTHOG_API_KEY",
+          "label": "PostHog personal API key (phx_…)",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.posthog.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "slack",
+  "name": "Slack",
+  "publisher": "Slack",
+  "description": "Search and post in Slack channels and threads.",
+  "category": "communication",
+  "docs_url": "https://docs.slack.dev/ai/slack-mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs a registered Slack app (internal or directory-published). No dynamic client registration."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.slack.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "wix",
+  "name": "Wix",
+  "publisher": "Wix",
+  "description": "Manage Wix sites.",
+  "category": "website",
+  "docs_url": "https://dev.wix.com/docs/overview/ai-the-wix-platform/the-wix-mcp.md",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.wix.com/mcp",
+      "headers": {
+        "Authorization": "{{WIX_API_KEY}}",
+        "wix-account-id": "{{WIX_ACCOUNT_ID}}"
+      },
+      "inputs": [
+        {
+          "key": "WIX_API_KEY",
+          "label": "Wix API key",
+          "secret": true,
+          "required": true
+        },
+        {
+          "key": "WIX_ACCOUNT_ID",
+          "label": "Wix account ID",
+          "secret": false,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

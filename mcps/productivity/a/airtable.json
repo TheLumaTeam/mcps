@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "airtable",
+  "name": "Airtable",
+  "publisher": "Airtable",
+  "description": "Read and update Airtable bases.",
+  "category": "productivity",
+  "docs_url": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.airtable.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "context7",
+  "name": "Context7",
+  "publisher": "Upstash",
+  "description": "Fetch current library documentation.",
+  "category": "developer-tools",
+  "docs_url": "https://context7.com/docs/resources/all-clients",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.context7.com/mcp",
+      "headers": {
+        "Authorization": "Bearer {{CONTEXT7_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "CONTEXT7_API_KEY",
+          "label": "Context7 API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ],
+      "env": {
+        "CONTEXT7_API_KEY": "{{CONTEXT7_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "CONTEXT7_API_KEY",
+          "label": "Context7 API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

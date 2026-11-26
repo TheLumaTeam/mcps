@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "time",
+  "name": "Time",
+  "publisher": "Model Context Protocol",
+  "description": "Current time and time zone conversion.",
+  "category": "developer-tools",
+  "docs_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "uvx",
+      "args": [
+        "mcp-server-time"
+      ]
+    }
+  ]
+}

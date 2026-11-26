@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "plaid",
+  "name": "Plaid Dashboard",
+  "publisher": "Plaid",
+  "description": "Query your Plaid integration data.",
+  "category": "commerce-finance",
+  "docs_url": "https://plaid.com/docs/resources/mcp/",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Access tokens expire after 15 minutes. Production data only."
+  ],
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://api.dashboard.plaid.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer {{PLAID_ACCESS_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "PLAID_ACCESS_TOKEN",
+          "label": "Plaid OAuth access token (mcp:dashboard scope)",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

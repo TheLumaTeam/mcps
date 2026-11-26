@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "prisma-postgres",
+  "name": "Prisma Postgres",
+  "publisher": "Prisma",
+  "description": "Manage Prisma Postgres databases.",
+  "category": "databases",
+  "docs_url": "https://www.prisma.io/docs/postgres/integrations/mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "The docs describe browser sign-in without naming the protocol."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.prisma.io/mcp"
+    }
+  ]
+}

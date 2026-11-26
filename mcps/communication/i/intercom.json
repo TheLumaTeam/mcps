@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "intercom",
+  "name": "Intercom",
+  "publisher": "Intercom",
+  "description": "Work with Intercom conversations and contacts.",
+  "category": "communication",
+  "docs_url": "https://developers.intercom.com/docs/guides/mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Australia-hosted workspaces are not supported."
+  ],
+  "options": [
+    {
+      "id": "token-us",
+      "label": "API token (US)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.intercom.com/mcp",
+      "headers": {
+        "Authorization": "Bearer {{INTERCOM_API_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "INTERCOM_API_TOKEN",
+          "label": "Intercom API token (US workspace)",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "token-eu",
+      "label": "API token (EU)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.eu.intercom.com/mcp",
+      "headers": {
+        "Authorization": "Bearer {{INTERCOM_API_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "INTERCOM_API_TOKEN",
+          "label": "Intercom API token (EU workspace)",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.intercom.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "new-relic",
+  "name": "New Relic",
+  "publisher": "New Relic",
+  "description": "Query New Relic observability data.",
+  "category": "observability",
+  "docs_url": "https://docs.newrelic.com/docs/agentic-ai/mcp/setup/",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs a paid plan. Some tools work only with OAuth."
+  ],
+  "options": [
+    {
+      "id": "key-us",
+      "label": "API key (US)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.newrelic.com/mcp/",
+      "headers": {
+        "api-key": "{{NEW_RELIC_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "NEW_RELIC_API_KEY",
+          "label": "New Relic user API key (NRAK-…)",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "key-eu",
+      "label": "API key (EU)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.eu.newrelic.com/mcp/",
+      "headers": {
+        "api-key": "{{NEW_RELIC_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "NEW_RELIC_API_KEY",
+          "label": "New Relic user API key (NRAK-…)",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.newrelic.com/mcp/"
+    }
+  ]
+}

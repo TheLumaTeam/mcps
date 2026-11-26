@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "mongodb",
+  "name": "MongoDB",
+  "publisher": "MongoDB",
+  "description": "Query MongoDB, read-only by default in this setup.",
+  "category": "databases",
+  "docs_url": "https://github.com/mongodb-js/mongodb-mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs Node 22.13 or newer."
+  ],
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mongodb-mcp-server@latest",
+        "--readOnly"
+      ],
+      "env": {
+        "MDB_MCP_CONNECTION_STRING": "{{MDB_MCP_CONNECTION_STRING}}"
+      },
+      "inputs": [
+        {
+          "key": "MDB_MCP_CONNECTION_STRING",
+          "label": "MongoDB connection string",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

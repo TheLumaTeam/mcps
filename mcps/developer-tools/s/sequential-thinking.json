@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "sequential-thinking",
+  "name": "Sequential Thinking",
+  "publisher": "Model Context Protocol",
+  "description": "A tool for step-by-step problem solving.",
+  "category": "developer-tools",
+  "docs_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    }
+  ]
+}

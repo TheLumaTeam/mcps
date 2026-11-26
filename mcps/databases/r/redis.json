@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "redis",
+  "name": "Redis",
+  "publisher": "Redis",
+  "description": "Read and write data in Redis.",
+  "category": "databases",
+  "docs_url": "https://github.com/redis/mcp-redis",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "A password in the URL is visible in the process list. Use a least-privilege ACL user."
+  ],
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "redis-mcp-server@latest",
+        "redis-mcp-server",
+        "--url",
+        "{{REDIS_URL}}"
+      ],
+      "inputs": [
+        {
+          "key": "REDIS_URL",
+          "label": "Redis URL, e.g. redis://localhost:6379/0",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

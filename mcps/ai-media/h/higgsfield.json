@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "higgsfield",
+  "name": "Higgsfield",
+  "publisher": "Higgsfield",
+  "description": "Generate images and video with Higgsfield.",
+  "category": "ai-media",
+  "docs_url": "https://higgsfield.ai/mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Higgsfield's page says no API key is required but does not name the sign-in protocol; its server advertises OAuth."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.higgsfield.ai/mcp"
+    }
+  ]
+}

@@ -1,0 +1,2662 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "schema_version": 1,
+      "id": "airtable",
+      "name": "Airtable",
+      "publisher": "Airtable",
+      "description": "Read and update Airtable bases.",
+      "category": "productivity",
+      "docs_url": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.airtable.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "amplitude",
+      "name": "Amplitude",
+      "publisher": "Amplitude",
+      "description": "Query Amplitude product analytics.",
+      "category": "analytics",
+      "docs_url": "https://amplitude.com/docs/amplitude-ai/amplitude-mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "EU accounts use https://mcp.eu.amplitude.com/mcp."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.amplitude.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "apify",
+      "name": "Apify",
+      "publisher": "Apify",
+      "description": "Run Apify Actors for scraping and automation.",
+      "category": "web-search",
+      "docs_url": "https://docs.apify.com/platform/integrations/mcp",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.apify.com",
+          "headers": {
+            "Authorization": "Bearer {{APIFY_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "APIFY_TOKEN",
+              "label": "Apify API token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.apify.com"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "asana",
+      "name": "Asana",
+      "publisher": "Asana",
+      "description": "Manage Asana tasks and projects.",
+      "category": "project-management",
+      "docs_url": "https://developers.asana.com/docs/using-asanas-mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.asana.com/v2/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "atlassian",
+      "name": "Atlassian (Jira & Confluence)",
+      "publisher": "Atlassian",
+      "description": "Work with Jira issues and Confluence pages.",
+      "category": "project-management",
+      "docs_url": "https://github.com/atlassian/atlassian-mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "An org admin can enable API token auth. Its header format is not confirmed here."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.atlassian.com/v2/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "aws-documentation",
+      "name": "AWS Documentation",
+      "publisher": "AWS",
+      "description": "Read and search AWS documentation locally.",
+      "category": "cloud",
+      "docs_url": "https://github.com/awslabs/mcp/tree/main/src/aws-documentation-mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "uvx",
+          "args": [
+            "awslabs.aws-documentation-mcp-server@latest"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "aws-knowledge",
+      "name": "AWS Knowledge",
+      "publisher": "AWS",
+      "description": "Search AWS documentation and guidance.",
+      "category": "cloud",
+      "docs_url": "https://github.com/awslabs/mcp/tree/main/src/aws-knowledge-mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Rate limited."
+      ],
+      "options": [
+        {
+          "id": "remote",
+          "label": "Hosted, no key",
+          "transport": "http",
+          "auth": "none",
+          "url": "https://knowledge-mcp.global.api.aws"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "axiom",
+      "name": "Axiom",
+      "publisher": "Axiom",
+      "description": "Query Axiom logs and events.",
+      "category": "observability",
+      "docs_url": "https://axiom.co/docs/console/intelligence/mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "token-us",
+          "label": "Token (US)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.axiom.co/mcp",
+          "headers": {
+            "Authorization": "Bearer {{AXIOM_TOKEN}}",
+            "x-axiom-org-id": "{{AXIOM_ORG_ID}}"
+          },
+          "inputs": [
+            {
+              "key": "AXIOM_TOKEN",
+              "label": "Axiom API or personal token",
+              "secret": true,
+              "required": true
+            },
+            {
+              "key": "AXIOM_ORG_ID",
+              "label": "Organization ID",
+              "secret": false,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "token-eu",
+          "label": "Token (EU)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.eu.axiom.co/mcp",
+          "headers": {
+            "Authorization": "Bearer {{AXIOM_TOKEN}}",
+            "x-axiom-org-id": "{{AXIOM_ORG_ID}}"
+          },
+          "inputs": [
+            {
+              "key": "AXIOM_TOKEN",
+              "label": "Axiom API or personal token",
+              "secret": true,
+              "required": true
+            },
+            {
+              "key": "AXIOM_ORG_ID",
+              "label": "Organization ID",
+              "secret": false,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.axiom.co/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "bigquery",
+      "name": "BigQuery",
+      "publisher": "Google Cloud",
+      "description": "Query and explore BigQuery datasets.",
+      "category": "databases",
+      "docs_url": "https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs the BigQuery API and MCP IAM roles."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://bigquery.googleapis.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "box",
+      "name": "Box",
+      "publisher": "Box",
+      "description": "Search and work with files stored in Box.",
+      "category": "productivity",
+      "docs_url": "https://developer.box.com/tutorials/connect-an-agent-to-box.md",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "A Box admin must enable the integration."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.box.com"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "brave-search",
+      "name": "Brave Search",
+      "publisher": "Brave",
+      "description": "Web search through the Brave Search API.",
+      "category": "web-search",
+      "docs_url": "https://github.com/brave/brave-search-mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@brave/brave-search-mcp-server",
+            "--transport",
+            "stdio"
+          ],
+          "env": {
+            "BRAVE_API_KEY": "{{BRAVE_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "BRAVE_API_KEY",
+              "label": "Brave Search API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "bright-data",
+      "name": "Bright Data",
+      "publisher": "Bright Data",
+      "description": "Web data collection and scraping.",
+      "category": "web-search",
+      "docs_url": "https://docs.brightdata.com/products/mcp-server/remote/quickstart",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "The hosted option puts the token in the URL; the local option does not."
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "@brightdata/mcp"
+          ],
+          "env": {
+            "API_TOKEN": "{{API_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "API_TOKEN",
+              "label": "Bright Data API token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "api-key",
+          "label": "Hosted with token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.brightdata.com/mcp?token={{API_TOKEN}}",
+          "inputs": [
+            {
+              "key": "API_TOKEN",
+              "label": "Bright Data API token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "browserbase",
+      "name": "Browserbase",
+      "publisher": "Browserbase",
+      "description": "Control cloud browsers.",
+      "category": "web-search",
+      "docs_url": "https://docs.browserbase.com/integrations/mcp/setup",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "The vendor puts the key in the URL, so it appears wherever the server URL is shown, such as `luma mcp list`."
+      ],
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.browserbase.com/mcp?browserbaseApiKey={{BROWSERBASE_API_KEY}}",
+          "inputs": [
+            {
+              "key": "BROWSERBASE_API_KEY",
+              "label": "Browserbase API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "cal-com",
+      "name": "Cal.com",
+      "publisher": "Cal.com",
+      "description": "Manage Cal.com bookings, event types and availability.",
+      "category": "calendar-scheduling",
+      "docs_url": "https://cal.com/docs/mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "@calcom/cal-mcp@latest"
+          ],
+          "env": {
+            "CAL_API_KEY": "{{CAL_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "CAL_API_KEY",
+              "label": "Cal.com API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.cal.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "calendly",
+      "name": "Calendly",
+      "publisher": "Calendly",
+      "description": "Manage Calendly scheduling.",
+      "category": "calendar-scheduling",
+      "docs_url": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.calendly.com"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "chrome-devtools",
+      "name": "Chrome DevTools",
+      "publisher": "Google Chrome",
+      "description": "Inspect, debug and profile pages in Chrome.",
+      "category": "developer-tools",
+      "docs_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Usage statistics are on by default; the --no-usage-statistics flag turns them off."
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "npx",
+          "args": [
+            "-y",
+            "chrome-devtools-mcp@latest"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "clickhouse",
+      "name": "ClickHouse",
+      "publisher": "ClickHouse",
+      "description": "Query ClickHouse, read-only by default.",
+      "category": "databases",
+      "docs_url": "https://github.com/ClickHouse/mcp-clickhouse",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "uv",
+          "args": [
+            "run",
+            "--with",
+            "mcp-clickhouse",
+            "--python",
+            "3.12",
+            "mcp-clickhouse"
+          ],
+          "env": {
+            "CLICKHOUSE_HOST": "{{CLICKHOUSE_HOST}}",
+            "CLICKHOUSE_USER": "{{CLICKHOUSE_USER}}",
+            "CLICKHOUSE_PASSWORD": "{{CLICKHOUSE_PASSWORD}}"
+          },
+          "inputs": [
+            {
+              "key": "CLICKHOUSE_HOST",
+              "label": "ClickHouse host",
+              "secret": false,
+              "required": true
+            },
+            {
+              "key": "CLICKHOUSE_USER",
+              "label": "User",
+              "secret": false,
+              "required": true
+            },
+            {
+              "key": "CLICKHOUSE_PASSWORD",
+              "label": "Password",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "clickup",
+      "name": "ClickUp",
+      "publisher": "ClickUp",
+      "description": "Manage ClickUp tasks and docs.",
+      "category": "project-management",
+      "docs_url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server.md",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.clickup.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "publisher": "Cloudflare",
+      "description": "Use the Cloudflare API.",
+      "category": "cloud",
+      "docs_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.cloudflare.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {{CLOUDFLARE_API_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "CLOUDFLARE_API_TOKEN",
+              "label": "Cloudflare API token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.cloudflare.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "cloudflare-docs",
+      "name": "Cloudflare Docs",
+      "publisher": "Cloudflare",
+      "description": "Search Cloudflare documentation.",
+      "category": "cloud",
+      "docs_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "remote",
+          "label": "Hosted, no key",
+          "transport": "http",
+          "auth": "none",
+          "url": "https://docs.mcp.cloudflare.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "context7",
+      "name": "Context7",
+      "publisher": "Upstash",
+      "description": "Fetch current library documentation.",
+      "category": "developer-tools",
+      "docs_url": "https://context7.com/docs/resources/all-clients",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.context7.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {{CONTEXT7_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "CONTEXT7_API_KEY",
+              "label": "Context7 API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@upstash/context7-mcp"
+          ],
+          "env": {
+            "CONTEXT7_API_KEY": "{{CONTEXT7_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "CONTEXT7_API_KEY",
+              "label": "Context7 API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "datadog",
+      "name": "Datadog",
+      "publisher": "Datadog",
+      "description": "Query Datadog logs, metrics and monitors.",
+      "category": "observability",
+      "docs_url": "https://docs.datadoghq.com/mcp_server/setup.md",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Other Datadog sites use different hosts; add those manually. GovCloud is not supported."
+      ],
+      "options": [
+        {
+          "id": "token-us1",
+          "label": "Access token (US1)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.datadoghq.com/v1/mcp",
+          "headers": {
+            "Authorization": "Bearer {{DATADOG_ACCESS_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "DATADOG_ACCESS_TOKEN",
+              "label": "Datadog access token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "token-eu1",
+          "label": "Access token (EU1)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.datadoghq.eu/v1/mcp",
+          "headers": {
+            "Authorization": "Bearer {{DATADOG_ACCESS_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "DATADOG_ACCESS_TOKEN",
+              "label": "Datadog access token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.datadoghq.com/v1/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "deepwiki",
+      "name": "DeepWiki",
+      "publisher": "Cognition",
+      "description": "Ask questions about public GitHub repositories.",
+      "category": "developer-tools",
+      "docs_url": "https://docs.devin.ai/work-with-devin/deepwiki-mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Public repositories only."
+      ],
+      "options": [
+        {
+          "id": "remote",
+          "label": "Hosted, no key",
+          "transport": "http",
+          "auth": "none",
+          "url": "https://mcp.deepwiki.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "dropbox",
+      "name": "Dropbox",
+      "publisher": "Dropbox",
+      "description": "Search and manage Dropbox files.",
+      "category": "productivity",
+      "docs_url": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Beta."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.dropbox.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "publisher": "ElevenLabs",
+      "description": "Speech, audio and voice agents.",
+      "category": "ai-media",
+      "docs_url": "https://elevenlabs.io/docs/agents-platform/operate/hosted-mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Agent tools publish changes directly by default."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://api.elevenlabs.io/v1/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "exa",
+      "name": "Exa",
+      "publisher": "Exa",
+      "description": "Web search built for agents.",
+      "category": "web-search",
+      "docs_url": "https://docs.exa.ai/reference/exa-mcp",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "keyless",
+          "label": "Keyless (rate limited)",
+          "transport": "http",
+          "auth": "none",
+          "url": "https://mcp.exa.ai/mcp"
+        },
+        {
+          "id": "api-key",
+          "label": "API key",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.exa.ai/mcp",
+          "headers": {
+            "x-api-key": "{{EXA_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "EXA_API_KEY",
+              "label": "Exa API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "fetch",
+      "name": "Fetch",
+      "publisher": "Model Context Protocol",
+      "description": "Fetch web pages for the agent.",
+      "category": "web-search",
+      "docs_url": "https://github.com/modelcontextprotocol/servers",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "uvx",
+          "args": [
+            "mcp-server-fetch"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "figma",
+      "name": "Figma",
+      "publisher": "Figma",
+      "description": "Read and edit Figma designs.",
+      "category": "design",
+      "docs_url": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Only clients in Figma's MCP catalog can connect."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.figma.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "filesystem",
+      "name": "Filesystem",
+      "publisher": "Model Context Protocol",
+      "description": "Read and write files inside a folder you choose.",
+      "category": "developer-tools",
+      "docs_url": "https://github.com/modelcontextprotocol/servers",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-filesystem",
+            "{{ALLOWED_DIRECTORY}}"
+          ],
+          "inputs": [
+            {
+              "key": "ALLOWED_DIRECTORY",
+              "label": "Folder the server may access",
+              "secret": false,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "publisher": "Firecrawl",
+      "description": "Search and scrape the web.",
+      "category": "web-search",
+      "docs_url": "https://docs.firecrawl.dev/mcp-server/keyless",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "keyless",
+          "label": "Keyless (daily limits)",
+          "transport": "http",
+          "auth": "none",
+          "url": "https://mcp.firecrawl.dev/v2/mcp"
+        },
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.firecrawl.dev/v2/mcp",
+          "headers": {
+            "Authorization": "Bearer {{FIRECRAWL_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "FIRECRAWL_API_KEY",
+              "label": "Firecrawl API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.firecrawl.dev/v2/mcp-oauth"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "git",
+      "name": "Git",
+      "publisher": "Model Context Protocol",
+      "description": "Inspect and work with a local Git repository.",
+      "category": "developer-tools",
+      "docs_url": "https://github.com/modelcontextprotocol/servers",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "uvx",
+          "args": [
+            "mcp-server-git",
+            "--repository",
+            "{{REPOSITORY_PATH}}"
+          ],
+          "inputs": [
+            {
+              "key": "REPOSITORY_PATH",
+              "label": "Repository folder",
+              "secret": false,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "github",
+      "name": "GitHub",
+      "publisher": "GitHub",
+      "description": "Work with repositories, issues and pull requests.",
+      "category": "developer-tools",
+      "docs_url": "https://github.com/github/github-mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://api.githubcopilot.com/mcp/",
+          "headers": {
+            "Authorization": "Bearer {{GITHUB_PERSONAL_ACCESS_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "GITHUB_PERSONAL_ACCESS_TOKEN",
+              "label": "GitHub personal access token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://api.githubcopilot.com/mcp/"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "gitlab",
+      "name": "GitLab",
+      "publisher": "GitLab",
+      "description": "Work with GitLab projects, issues and merge requests.",
+      "category": "developer-tools",
+      "docs_url": "https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "The MCP server must be allowed for your group or instance."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://{{GITLAB_HOST}}/api/v4/mcp",
+          "inputs": [
+            {
+              "key": "GITLAB_HOST",
+              "label": "GitLab hostname",
+              "secret": false,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "gmail",
+      "name": "Gmail",
+      "publisher": "Google",
+      "description": "Search, read and draft email in Gmail.",
+      "category": "communication",
+      "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs an OAuth client ID and secret that you create in Google Cloud.",
+        "Google Cloud's supported-products page labels this server Developer Preview."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://gmailmcp.googleapis.com/mcp/v1"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "google-calendar",
+      "name": "Google Calendar",
+      "publisher": "Google",
+      "description": "Read and manage Google Calendar events.",
+      "category": "calendar-scheduling",
+      "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs an OAuth client ID and secret that you create in Google Cloud.",
+        "Google Cloud's supported-products page labels this server Developer Preview."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://calendarmcp.googleapis.com/mcp/v1"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "google-chat",
+      "name": "Google Chat",
+      "publisher": "Google",
+      "description": "Read and post messages in Google Chat.",
+      "category": "communication",
+      "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs an OAuth client ID and secret that you create in Google Cloud.",
+        "Google Cloud's supported-products page labels this server Developer Preview.",
+        "Write operations need a configured Chat app."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://chatmcp.googleapis.com/mcp/v1"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "google-drive",
+      "name": "Google Drive",
+      "publisher": "Google",
+      "description": "Search and read Google Drive files.",
+      "category": "productivity",
+      "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs an OAuth client ID and secret that you create in Google Cloud.",
+        "Google Cloud's supported-products page labels this server Developer Preview."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://drivemcp.googleapis.com/mcp/v1"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "grafana",
+      "name": "Grafana",
+      "publisher": "Grafana Labs",
+      "description": "Query Grafana dashboards and data sources.",
+      "category": "observability",
+      "docs_url": "https://github.com/grafana/mcp-grafana",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "uvx",
+          "args": [
+            "mcp-grafana"
+          ],
+          "env": {
+            "GRAFANA_URL": "{{GRAFANA_URL}}",
+            "GRAFANA_SERVICE_ACCOUNT_TOKEN": "{{GRAFANA_SERVICE_ACCOUNT_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "GRAFANA_URL",
+              "label": "Grafana URL",
+              "secret": false,
+              "required": true
+            },
+            {
+              "key": "GRAFANA_SERVICE_ACCOUNT_TOKEN",
+              "label": "Service account token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "heroku",
+      "name": "Heroku",
+      "publisher": "Heroku",
+      "description": "Manage Heroku apps.",
+      "category": "cloud",
+      "docs_url": "https://devcenter.heroku.com/articles/heroku-mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "The vendor page (last updated 2025) calls this early development."
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@heroku/mcp-server"
+          ],
+          "env": {
+            "HEROKU_API_KEY": "{{HEROKU_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "HEROKU_API_KEY",
+              "label": "Heroku authorization token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "higgsfield",
+      "name": "Higgsfield",
+      "publisher": "Higgsfield",
+      "description": "Generate images and video with Higgsfield.",
+      "category": "ai-media",
+      "docs_url": "https://higgsfield.ai/mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Higgsfield's page says no API key is required but does not name the sign-in protocol; its server advertises OAuth."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.higgsfield.ai/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "honeycomb",
+      "name": "Honeycomb",
+      "publisher": "Honeycomb",
+      "description": "Query Honeycomb telemetry.",
+      "category": "observability",
+      "docs_url": "https://docs.honeycomb.io/integrations/mcp/configuration-guide.md",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Honeycomb Intelligence must be enabled."
+      ],
+      "options": [
+        {
+          "id": "token-us",
+          "label": "API key (US)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.honeycomb.io/mcp",
+          "headers": {
+            "Authorization": "Bearer {{HONEYCOMB_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "HONEYCOMB_API_KEY",
+              "label": "API key as KEY_ID:SECRET_KEY",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "token-eu",
+          "label": "API key (EU)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.eu1.honeycomb.io/mcp",
+          "headers": {
+            "Authorization": "Bearer {{HONEYCOMB_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "HONEYCOMB_API_KEY",
+              "label": "API key as KEY_ID:SECRET_KEY",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.honeycomb.io/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "hubspot",
+      "name": "HubSpot",
+      "publisher": "HubSpot",
+      "description": "Work with HubSpot CRM records.",
+      "category": "crm-marketing",
+      "docs_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-hubspot-mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs an MCP connector you create in HubSpot."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.hubspot.com"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "publisher": "Hugging Face",
+      "description": "Search models, datasets and Spaces.",
+      "category": "ai-media",
+      "docs_url": "https://github.com/huggingface/hf-mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://huggingface.co/mcp",
+          "headers": {
+            "Authorization": "Bearer {{HF_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "HF_TOKEN",
+              "label": "Hugging Face token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://huggingface.co/mcp?login"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "intercom",
+      "name": "Intercom",
+      "publisher": "Intercom",
+      "description": "Work with Intercom conversations and contacts.",
+      "category": "communication",
+      "docs_url": "https://developers.intercom.com/docs/guides/mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Australia-hosted workspaces are not supported."
+      ],
+      "options": [
+        {
+          "id": "token-us",
+          "label": "API token (US)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.intercom.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {{INTERCOM_API_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "INTERCOM_API_TOKEN",
+              "label": "Intercom API token (US workspace)",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "token-eu",
+          "label": "API token (EU)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.eu.intercom.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {{INTERCOM_API_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "INTERCOM_API_TOKEN",
+              "label": "Intercom API token (EU workspace)",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.intercom.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "klaviyo",
+      "name": "Klaviyo",
+      "publisher": "Klaviyo",
+      "description": "Work with Klaviyo campaigns and profiles.",
+      "category": "crm-marketing",
+      "docs_url": "https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "uvx",
+          "args": [
+            "klaviyo-mcp-server@latest"
+          ],
+          "env": {
+            "PRIVATE_API_KEY": "{{PRIVATE_API_KEY}}",
+            "READ_ONLY": "{{READ_ONLY}}"
+          },
+          "inputs": [
+            {
+              "key": "PRIVATE_API_KEY",
+              "label": "Klaviyo private API key",
+              "secret": true,
+              "required": true
+            },
+            {
+              "key": "READ_ONLY",
+              "label": "Read-only (true or false)",
+              "secret": false,
+              "required": true,
+              "default": "true"
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.klaviyo.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "linear",
+      "name": "Linear",
+      "publisher": "Linear",
+      "description": "Find, create and update Linear issues and projects.",
+      "category": "project-management",
+      "docs_url": "https://linear.app/docs/mcp",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.linear.app/mcp",
+          "headers": {
+            "Authorization": "Bearer {{LINEAR_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "LINEAR_API_KEY",
+              "label": "Linear API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.linear.app/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "memory",
+      "name": "Memory",
+      "publisher": "Model Context Protocol",
+      "description": "A local knowledge-graph memory.",
+      "category": "developer-tools",
+      "docs_url": "https://github.com/modelcontextprotocol/servers",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-memory"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "microsoft-learn",
+      "name": "Microsoft Learn",
+      "publisher": "Microsoft",
+      "description": "Search and fetch Microsoft documentation.",
+      "category": "developer-tools",
+      "docs_url": "https://learn.microsoft.com/en-us/training/support/mcp",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "remote",
+          "label": "Hosted, no key",
+          "transport": "http",
+          "auth": "none",
+          "url": "https://learn.microsoft.com/api/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "miro",
+      "name": "Miro",
+      "publisher": "Miro",
+      "description": "Work with Miro boards.",
+      "category": "design",
+      "docs_url": "https://developers.miro.com/docs/connecting-to-miro-mcp.md",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.miro.com/"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "mixpanel",
+      "name": "Mixpanel",
+      "publisher": "Mixpanel",
+      "description": "Query Mixpanel analytics.",
+      "category": "analytics",
+      "docs_url": "https://docs.mixpanel.com/docs/mcp.md",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "EU and India accounts use different hosts."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.mixpanel.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "monday",
+      "name": "monday.com",
+      "publisher": "monday.com",
+      "description": "Work with monday.com boards and items.",
+      "category": "project-management",
+      "docs_url": "https://developer.monday.com/api-reference/docs/mcp-api-token.md",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Personal tokens are documented for personal use and testing."
+      ],
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.monday.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {{MONDAY_API_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "MONDAY_API_TOKEN",
+              "label": "monday.com personal API token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.monday.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "mongodb",
+      "name": "MongoDB",
+      "publisher": "MongoDB",
+      "description": "Query MongoDB, read-only by default in this setup.",
+      "category": "databases",
+      "docs_url": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs Node 22.13 or newer."
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "-y",
+            "mongodb-mcp-server@latest",
+            "--readOnly"
+          ],
+          "env": {
+            "MDB_MCP_CONNECTION_STRING": "{{MDB_MCP_CONNECTION_STRING}}"
+          },
+          "inputs": [
+            {
+              "key": "MDB_MCP_CONNECTION_STRING",
+              "label": "MongoDB connection string",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "neon",
+      "name": "Neon",
+      "publisher": "Neon",
+      "description": "Manage Neon Postgres projects.",
+      "category": "databases",
+      "docs_url": "https://neon.com/docs/ai/neon-mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Neon recommends it for development and testing only."
+      ],
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.neon.tech/mcp",
+          "headers": {
+            "Authorization": "Bearer {{NEON_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "NEON_API_KEY",
+              "label": "Neon API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.neon.tech/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "netlify",
+      "name": "Netlify",
+      "publisher": "Netlify",
+      "description": "Create, deploy and manage Netlify sites.",
+      "category": "cloud",
+      "docs_url": "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview.md",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Netlify's docs list no auth settings for the local server."
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@netlify/mcp"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "new-relic",
+      "name": "New Relic",
+      "publisher": "New Relic",
+      "description": "Query New Relic observability data.",
+      "category": "observability",
+      "docs_url": "https://docs.newrelic.com/docs/agentic-ai/mcp/setup/",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs a paid plan. Some tools work only with OAuth."
+      ],
+      "options": [
+        {
+          "id": "key-us",
+          "label": "API key (US)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.newrelic.com/mcp/",
+          "headers": {
+            "api-key": "{{NEW_RELIC_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "NEW_RELIC_API_KEY",
+              "label": "New Relic user API key (NRAK-…)",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "key-eu",
+          "label": "API key (EU)",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.eu.newrelic.com/mcp/",
+          "headers": {
+            "api-key": "{{NEW_RELIC_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "NEW_RELIC_API_KEY",
+              "label": "New Relic user API key (NRAK-…)",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.newrelic.com/mcp/"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "notion",
+      "name": "Notion",
+      "publisher": "Notion",
+      "description": "Search and edit Notion pages and databases.",
+      "category": "productivity",
+      "docs_url": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "MCP tokens need a Business or Enterprise workspace owner."
+      ],
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.notion.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {{NOTION_MCP_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "NOTION_MCP_TOKEN",
+              "label": "Notion MCP token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.notion.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "pagerduty",
+      "name": "PagerDuty",
+      "publisher": "PagerDuty",
+      "description": "Work with PagerDuty incidents and services.",
+      "category": "observability",
+      "docs_url": "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "EU accounts use https://mcp.eu.pagerduty.com/mcp."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.pagerduty.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "paypal",
+      "name": "PayPal",
+      "publisher": "PayPal",
+      "description": "Work with PayPal payments and invoices.",
+      "category": "commerce-finance",
+      "docs_url": "https://developer.paypal.com/ai-tools/mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "PayPal also documents a hosted server, but its /http URL returned 404 when checked, so it is not listed."
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@paypal/mcp",
+            "--tools=all"
+          ],
+          "env": {
+            "PAYPAL_ACCESS_TOKEN": "{{PAYPAL_ACCESS_TOKEN}}",
+            "PAYPAL_ENVIRONMENT": "{{PAYPAL_ENVIRONMENT}}"
+          },
+          "inputs": [
+            {
+              "key": "PAYPAL_ACCESS_TOKEN",
+              "label": "PayPal access token",
+              "secret": true,
+              "required": true
+            },
+            {
+              "key": "PAYPAL_ENVIRONMENT",
+              "label": "SANDBOX or PRODUCTION",
+              "secret": false,
+              "required": true,
+              "default": "SANDBOX"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "perplexity",
+      "name": "Perplexity",
+      "publisher": "Perplexity",
+      "description": "Search and research with Perplexity.",
+      "category": "web-search",
+      "docs_url": "https://docs.perplexity.ai/guides/mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Tool calls are billed to your API key."
+      ],
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://api.perplexity.ai/mcp",
+          "headers": {
+            "Authorization": "Bearer {{PERPLEXITY_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "PERPLEXITY_API_KEY",
+              "label": "Perplexity API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@perplexity-ai/mcp-server"
+          ],
+          "env": {
+            "PERPLEXITY_API_KEY": "{{PERPLEXITY_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "PERPLEXITY_API_KEY",
+              "label": "Perplexity API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://api.perplexity.ai/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "plaid",
+      "name": "Plaid Dashboard",
+      "publisher": "Plaid",
+      "description": "Query your Plaid integration data.",
+      "category": "commerce-finance",
+      "docs_url": "https://plaid.com/docs/resources/mcp/",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Access tokens expire after 15 minutes. Production data only."
+      ],
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://api.dashboard.plaid.com/mcp/",
+          "headers": {
+            "Authorization": "Bearer {{PLAID_ACCESS_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "PLAID_ACCESS_TOKEN",
+              "label": "Plaid OAuth access token (mcp:dashboard scope)",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "planetscale",
+      "name": "PlanetScale",
+      "publisher": "PlanetScale",
+      "description": "Work with PlanetScale databases.",
+      "category": "databases",
+      "docs_url": "https://planetscale.com/docs/mcp/service-token.md",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.pscale.dev/mcp/planetscale",
+          "headers": {
+            "Authorization": "Bearer {{PLANETSCALE_API_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "PLANETSCALE_API_TOKEN",
+              "label": "PlanetScale service token secret (pscale_tkn_…)",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.pscale.dev/mcp/planetscale"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "playwright",
+      "name": "Playwright",
+      "publisher": "Microsoft",
+      "description": "Drive a web browser through Playwright.",
+      "category": "developer-tools",
+      "docs_url": "https://github.com/microsoft/playwright-mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs Node 20 or newer."
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "npx",
+          "args": [
+            "@playwright/mcp@latest"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "posthog",
+      "name": "PostHog",
+      "publisher": "PostHog",
+      "description": "Query PostHog analytics, flags and experiments.",
+      "category": "analytics",
+      "docs_url": "https://posthog.com/docs/model-context-protocol",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.posthog.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {{POSTHOG_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "POSTHOG_API_KEY",
+              "label": "PostHog personal API key (phx_…)",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.posthog.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "postman",
+      "name": "Postman",
+      "publisher": "Postman",
+      "description": "Work with Postman workspaces, collections and APIs.",
+      "category": "developer-tools",
+      "docs_url": "https://github.com/postmanlabs/postman-mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.postman.com/minimal",
+          "headers": {
+            "Authorization": "Bearer {{POSTMAN_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "POSTMAN_API_KEY",
+              "label": "Postman API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "@postman/postman-mcp-server"
+          ],
+          "env": {
+            "POSTMAN_API_KEY": "{{POSTMAN_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "POSTMAN_API_KEY",
+              "label": "Postman API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.postman.com/minimal"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "prisma-postgres",
+      "name": "Prisma Postgres",
+      "publisher": "Prisma",
+      "description": "Manage Prisma Postgres databases.",
+      "category": "databases",
+      "docs_url": "https://www.prisma.io/docs/postgres/integrations/mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "The docs describe browser sign-in without naming the protocol."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.prisma.io/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "railway",
+      "name": "Railway",
+      "publisher": "Railway",
+      "description": "Manage Railway projects and deployments.",
+      "category": "cloud",
+      "docs_url": "https://docs.railway.com/ai/mcp-server",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.railway.com"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "redis",
+      "name": "Redis",
+      "publisher": "Redis",
+      "description": "Read and write data in Redis.",
+      "category": "databases",
+      "docs_url": "https://github.com/redis/mcp-redis",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "A password in the URL is visible in the process list. Use a least-privilege ACL user."
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "uvx",
+          "args": [
+            "--from",
+            "redis-mcp-server@latest",
+            "redis-mcp-server",
+            "--url",
+            "{{REDIS_URL}}"
+          ],
+          "inputs": [
+            {
+              "key": "REDIS_URL",
+              "label": "Redis URL, e.g. redis://localhost:6379/0",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "render",
+      "name": "Render",
+      "publisher": "Render",
+      "description": "Manage Render services and databases.",
+      "category": "cloud",
+      "docs_url": "https://render.com/docs/mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Render warns that some operations are destructive."
+      ],
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.render.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {{RENDER_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "RENDER_API_KEY",
+              "label": "Render API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.render.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "replicate",
+      "name": "Replicate",
+      "publisher": "Replicate",
+      "description": "Run models on Replicate.",
+      "category": "ai-media",
+      "docs_url": "https://replicate.com/docs/reference/mcp",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "-y",
+            "replicate-mcp"
+          ],
+          "env": {
+            "REPLICATE_API_TOKEN": "{{REPLICATE_API_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "REPLICATE_API_TOKEN",
+              "label": "Replicate API token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "sentry",
+      "name": "Sentry",
+      "publisher": "Sentry",
+      "description": "Investigate Sentry issues and errors.",
+      "category": "observability",
+      "docs_url": "https://mcp.sentry.dev/",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.sentry.dev/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "sequential-thinking",
+      "name": "Sequential Thinking",
+      "publisher": "Model Context Protocol",
+      "description": "A tool for step-by-step problem solving.",
+      "category": "developer-tools",
+      "docs_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-sequential-thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "shopify-dev",
+      "name": "Shopify Dev",
+      "publisher": "Shopify",
+      "description": "Search Shopify developer docs and APIs.",
+      "category": "commerce-finance",
+      "docs_url": "https://shopify.dev/docs/apps/build/devmcp",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@shopify/dev-mcp@latest"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "slack",
+      "name": "Slack",
+      "publisher": "Slack",
+      "description": "Search and post in Slack channels and threads.",
+      "category": "communication",
+      "docs_url": "https://docs.slack.dev/ai/slack-mcp-server",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs a registered Slack app (internal or directory-published). No dynamic client registration."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.slack.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "square",
+      "name": "Square",
+      "publisher": "Square",
+      "description": "Work with Square payments, catalog and orders.",
+      "category": "commerce-finance",
+      "docs_url": "https://developer.squareup.com/docs/mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Beta. The hosted server only accepts allow-listed clients."
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "square-mcp-server",
+            "start"
+          ],
+          "env": {
+            "ACCESS_TOKEN": "{{ACCESS_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "ACCESS_TOKEN",
+              "label": "Square access token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.squareup.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "stripe",
+      "name": "Stripe",
+      "publisher": "Stripe",
+      "description": "Work with Stripe customers, payments and docs.",
+      "category": "commerce-finance",
+      "docs_url": "https://docs.stripe.com/mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "From January 11, 2027 Stripe rejects full-access secret keys here; use an agent key."
+      ],
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.stripe.com",
+          "headers": {
+            "Authorization": "Bearer {{STRIPE_AGENT_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "STRIPE_AGENT_API_KEY",
+              "label": "Stripe agent API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.stripe.com"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "supabase",
+      "name": "Supabase",
+      "publisher": "Supabase",
+      "description": "Manage Supabase projects and databases.",
+      "category": "databases",
+      "docs_url": "https://supabase.com/docs/guides/getting-started/mcp",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Supabase's docs warn about prompt injection from database contents."
+      ],
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key or token",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.supabase.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {{SUPABASE_ACCESS_TOKEN}}"
+          },
+          "inputs": [
+            {
+              "key": "SUPABASE_ACCESS_TOKEN",
+              "label": "Supabase personal access token",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.supabase.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "tavily",
+      "name": "Tavily",
+      "publisher": "Tavily",
+      "description": "Web search, extraction and crawling.",
+      "category": "web-search",
+      "docs_url": "https://docs.tavily.com/documentation/mcp",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "api_key",
+          "command": "npx",
+          "args": [
+            "-y",
+            "tavily-mcp@latest"
+          ],
+          "env": {
+            "TAVILY_API_KEY": "{{TAVILY_API_KEY}}"
+          },
+          "inputs": [
+            {
+              "key": "TAVILY_API_KEY",
+              "label": "Tavily API key",
+              "secret": true,
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.tavily.com/mcp/"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "time",
+      "name": "Time",
+      "publisher": "Model Context Protocol",
+      "description": "Current time and time zone conversion.",
+      "category": "developer-tools",
+      "docs_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "local",
+          "label": "Run locally",
+          "transport": "stdio",
+          "auth": "none",
+          "command": "uvx",
+          "args": [
+            "mcp-server-time"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "todoist",
+      "name": "Todoist",
+      "publisher": "Doist",
+      "description": "Manage Todoist tasks and projects.",
+      "category": "productivity",
+      "docs_url": "https://developer.todoist.com/api/v1/todoist-mcp.md",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://ai.todoist.net/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "vercel",
+      "name": "Vercel",
+      "publisher": "Vercel",
+      "description": "Work with Vercel projects and deployments.",
+      "category": "cloud",
+      "docs_url": "https://vercel.com/docs/mcp",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.vercel.com"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "wix",
+      "name": "Wix",
+      "publisher": "Wix",
+      "description": "Manage Wix sites.",
+      "category": "website",
+      "docs_url": "https://dev.wix.com/docs/overview/ai-the-wix-platform/the-wix-mcp.md",
+      "verified_at": "2026-11-26",
+      "options": [
+        {
+          "id": "api-key",
+          "label": "API key",
+          "transport": "http",
+          "auth": "api_key",
+          "url": "https://mcp.wix.com/mcp",
+          "headers": {
+            "Authorization": "{{WIX_API_KEY}}",
+            "wix-account-id": "{{WIX_ACCOUNT_ID}}"
+          },
+          "inputs": [
+            {
+              "key": "WIX_API_KEY",
+              "label": "Wix API key",
+              "secret": true,
+              "required": true
+            },
+            {
+              "key": "WIX_ACCOUNT_ID",
+              "label": "Wix account ID",
+              "secret": false,
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "zoom",
+      "name": "Zoom",
+      "publisher": "Zoom",
+      "description": "Use Zoom meeting data and actions.",
+      "category": "communication",
+      "docs_url": "https://developers.zoom.us/docs/mcp/",
+      "verified_at": "2026-11-26",
+      "notes": [
+        "Needs a Zoom app you register yourself. The endpoint comes from the getting-started example."
+      ],
+      "options": [
+        {
+          "id": "oauth",
+          "label": "Sign in (OAuth)",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://mcp.zoom.us/mcp/zoom/streamable"
+        }
+      ]
+    }
+  ]
+}

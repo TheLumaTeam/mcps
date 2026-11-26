@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "exa",
+  "name": "Exa",
+  "publisher": "Exa",
+  "description": "Web search built for agents.",
+  "category": "web-search",
+  "docs_url": "https://docs.exa.ai/reference/exa-mcp",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "keyless",
+      "label": "Keyless (rate limited)",
+      "transport": "http",
+      "auth": "none",
+      "url": "https://mcp.exa.ai/mcp"
+    },
+    {
+      "id": "api-key",
+      "label": "API key",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.exa.ai/mcp",
+      "headers": {
+        "x-api-key": "{{EXA_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "EXA_API_KEY",
+          "label": "Exa API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

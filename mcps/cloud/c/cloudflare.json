@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "publisher": "Cloudflare",
+  "description": "Use the Cloudflare API.",
+  "category": "cloud",
+  "docs_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.cloudflare.com/mcp",
+      "headers": {
+        "Authorization": "Bearer {{CLOUDFLARE_API_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "CLOUDFLARE_API_TOKEN",
+          "label": "Cloudflare API token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.cloudflare.com/mcp"
+    }
+  ]
+}

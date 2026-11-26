@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "netlify",
+  "name": "Netlify",
+  "publisher": "Netlify",
+  "description": "Create, deploy and manage Netlify sites.",
+  "category": "cloud",
+  "docs_url": "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview.md",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Netlify's docs list no auth settings for the local server."
+  ],
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@netlify/mcp"
+      ]
+    }
+  ]
+}

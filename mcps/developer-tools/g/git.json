@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "git",
+  "name": "Git",
+  "publisher": "Model Context Protocol",
+  "description": "Inspect and work with a local Git repository.",
+  "category": "developer-tools",
+  "docs_url": "https://github.com/modelcontextprotocol/servers",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "uvx",
+      "args": [
+        "mcp-server-git",
+        "--repository",
+        "{{REPOSITORY_PATH}}"
+      ],
+      "inputs": [
+        {
+          "key": "REPOSITORY_PATH",
+          "label": "Repository folder",
+          "secret": false,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

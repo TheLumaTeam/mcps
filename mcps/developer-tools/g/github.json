@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "github",
+  "name": "GitHub",
+  "publisher": "GitHub",
+  "description": "Work with repositories, issues and pull requests.",
+  "category": "developer-tools",
+  "docs_url": "https://github.com/github/github-mcp-server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer {{GITHUB_PERSONAL_ACCESS_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "GITHUB_PERSONAL_ACCESS_TOKEN",
+          "label": "GitHub personal access token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://api.githubcopilot.com/mcp/"
+    }
+  ]
+}

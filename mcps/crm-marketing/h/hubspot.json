@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "hubspot",
+  "name": "HubSpot",
+  "publisher": "HubSpot",
+  "description": "Work with HubSpot CRM records.",
+  "category": "crm-marketing",
+  "docs_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-hubspot-mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs an MCP connector you create in HubSpot."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.hubspot.com"
+    }
+  ]
+}

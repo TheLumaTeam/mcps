@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "replicate",
+  "name": "Replicate",
+  "publisher": "Replicate",
+  "description": "Run models on Replicate.",
+  "category": "ai-media",
+  "docs_url": "https://replicate.com/docs/reference/mcp",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "-y",
+        "replicate-mcp"
+      ],
+      "env": {
+        "REPLICATE_API_TOKEN": "{{REPLICATE_API_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "REPLICATE_API_TOKEN",
+          "label": "Replicate API token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

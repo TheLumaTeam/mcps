@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "browserbase",
+  "name": "Browserbase",
+  "publisher": "Browserbase",
+  "description": "Control cloud browsers.",
+  "category": "web-search",
+  "docs_url": "https://docs.browserbase.com/integrations/mcp/setup",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "The vendor puts the key in the URL, so it appears wherever the server URL is shown, such as `luma mcp list`."
+  ],
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.browserbase.com/mcp?browserbaseApiKey={{BROWSERBASE_API_KEY}}",
+      "inputs": [
+        {
+          "key": "BROWSERBASE_API_KEY",
+          "label": "Browserbase API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

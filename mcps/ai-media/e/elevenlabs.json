@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "elevenlabs",
+  "name": "ElevenLabs",
+  "publisher": "ElevenLabs",
+  "description": "Speech, audio and voice agents.",
+  "category": "ai-media",
+  "docs_url": "https://elevenlabs.io/docs/agents-platform/operate/hosted-mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Agent tools publish changes directly by default."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://api.elevenlabs.io/v1/mcp"
+    }
+  ]
+}

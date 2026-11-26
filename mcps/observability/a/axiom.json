@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "axiom",
+  "name": "Axiom",
+  "publisher": "Axiom",
+  "description": "Query Axiom logs and events.",
+  "category": "observability",
+  "docs_url": "https://axiom.co/docs/console/intelligence/mcp-server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "token-us",
+      "label": "Token (US)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.axiom.co/mcp",
+      "headers": {
+        "Authorization": "Bearer {{AXIOM_TOKEN}}",
+        "x-axiom-org-id": "{{AXIOM_ORG_ID}}"
+      },
+      "inputs": [
+        {
+          "key": "AXIOM_TOKEN",
+          "label": "Axiom API or personal token",
+          "secret": true,
+          "required": true
+        },
+        {
+          "key": "AXIOM_ORG_ID",
+          "label": "Organization ID",
+          "secret": false,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "token-eu",
+      "label": "Token (EU)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.eu.axiom.co/mcp",
+      "headers": {
+        "Authorization": "Bearer {{AXIOM_TOKEN}}",
+        "x-axiom-org-id": "{{AXIOM_ORG_ID}}"
+      },
+      "inputs": [
+        {
+          "key": "AXIOM_TOKEN",
+          "label": "Axiom API or personal token",
+          "secret": true,
+          "required": true
+        },
+        {
+          "key": "AXIOM_ORG_ID",
+          "label": "Organization ID",
+          "secret": false,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.axiom.co/mcp"
+    }
+  ]
+}

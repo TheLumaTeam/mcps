@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "render",
+  "name": "Render",
+  "publisher": "Render",
+  "description": "Manage Render services and databases.",
+  "category": "cloud",
+  "docs_url": "https://render.com/docs/mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Render warns that some operations are destructive."
+  ],
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.render.com/mcp",
+      "headers": {
+        "Authorization": "Bearer {{RENDER_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "RENDER_API_KEY",
+          "label": "Render API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.render.com/mcp"
+    }
+  ]
+}

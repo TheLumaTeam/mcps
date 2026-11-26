@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "cloudflare-docs",
+  "name": "Cloudflare Docs",
+  "publisher": "Cloudflare",
+  "description": "Search Cloudflare documentation.",
+  "category": "cloud",
+  "docs_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "remote",
+      "label": "Hosted, no key",
+      "transport": "http",
+      "auth": "none",
+      "url": "https://docs.mcp.cloudflare.com/mcp"
+    }
+  ]
+}

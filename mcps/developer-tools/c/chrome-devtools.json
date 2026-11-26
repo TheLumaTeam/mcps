@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "chrome-devtools",
+  "name": "Chrome DevTools",
+  "publisher": "Google Chrome",
+  "description": "Inspect, debug and profile pages in Chrome.",
+  "category": "developer-tools",
+  "docs_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Usage statistics are on by default; the --no-usage-statistics flag turns them off."
+  ],
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ]
+    }
+  ]
+}

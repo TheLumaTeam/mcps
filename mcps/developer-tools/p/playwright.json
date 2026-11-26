@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "playwright",
+  "name": "Playwright",
+  "publisher": "Microsoft",
+  "description": "Drive a web browser through Playwright.",
+  "category": "developer-tools",
+  "docs_url": "https://github.com/microsoft/playwright-mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs Node 20 or newer."
+  ],
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    }
+  ]
+}

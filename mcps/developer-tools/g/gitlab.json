@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "gitlab",
+  "name": "GitLab",
+  "publisher": "GitLab",
+  "description": "Work with GitLab projects, issues and merge requests.",
+  "category": "developer-tools",
+  "docs_url": "https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "The MCP server must be allowed for your group or instance."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://{{GITLAB_HOST}}/api/v4/mcp",
+      "inputs": [
+        {
+          "key": "GITLAB_HOST",
+          "label": "GitLab hostname",
+          "secret": false,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

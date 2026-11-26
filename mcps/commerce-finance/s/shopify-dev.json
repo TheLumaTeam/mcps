@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "shopify-dev",
+  "name": "Shopify Dev",
+  "publisher": "Shopify",
+  "description": "Search Shopify developer docs and APIs.",
+  "category": "commerce-finance",
+  "docs_url": "https://shopify.dev/docs/apps/build/devmcp",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@shopify/dev-mcp@latest"
+      ]
+    }
+  ]
+}

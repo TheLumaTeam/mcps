@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "google-drive",
+  "name": "Google Drive",
+  "publisher": "Google",
+  "description": "Search and read Google Drive files.",
+  "category": "productivity",
+  "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs an OAuth client ID and secret that you create in Google Cloud.",
+    "Google Cloud's supported-products page labels this server Developer Preview."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://drivemcp.googleapis.com/mcp/v1"
+    }
+  ]
+}

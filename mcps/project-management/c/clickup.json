@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "clickup",
+  "name": "ClickUp",
+  "publisher": "ClickUp",
+  "description": "Manage ClickUp tasks and docs.",
+  "category": "project-management",
+  "docs_url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server.md",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.clickup.com/mcp"
+    }
+  ]
+}

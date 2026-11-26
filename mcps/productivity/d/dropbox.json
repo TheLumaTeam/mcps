@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "dropbox",
+  "name": "Dropbox",
+  "publisher": "Dropbox",
+  "description": "Search and manage Dropbox files.",
+  "category": "productivity",
+  "docs_url": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Beta."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.dropbox.com/mcp"
+    }
+  ]
+}

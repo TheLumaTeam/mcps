@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "honeycomb",
+  "name": "Honeycomb",
+  "publisher": "Honeycomb",
+  "description": "Query Honeycomb telemetry.",
+  "category": "observability",
+  "docs_url": "https://docs.honeycomb.io/integrations/mcp/configuration-guide.md",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Honeycomb Intelligence must be enabled."
+  ],
+  "options": [
+    {
+      "id": "token-us",
+      "label": "API key (US)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.honeycomb.io/mcp",
+      "headers": {
+        "Authorization": "Bearer {{HONEYCOMB_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "HONEYCOMB_API_KEY",
+          "label": "API key as KEY_ID:SECRET_KEY",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "token-eu",
+      "label": "API key (EU)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.eu1.honeycomb.io/mcp",
+      "headers": {
+        "Authorization": "Bearer {{HONEYCOMB_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "HONEYCOMB_API_KEY",
+          "label": "API key as KEY_ID:SECRET_KEY",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.honeycomb.io/mcp"
+    }
+  ]
+}

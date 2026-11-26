@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "zoom",
+  "name": "Zoom",
+  "publisher": "Zoom",
+  "description": "Use Zoom meeting data and actions.",
+  "category": "communication",
+  "docs_url": "https://developers.zoom.us/docs/mcp/",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs a Zoom app you register yourself. The endpoint comes from the getting-started example."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.zoom.us/mcp/zoom/streamable"
+    }
+  ]
+}

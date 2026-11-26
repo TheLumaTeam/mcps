@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "filesystem",
+  "name": "Filesystem",
+  "publisher": "Model Context Protocol",
+  "description": "Read and write files inside a folder you choose.",
+  "category": "developer-tools",
+  "docs_url": "https://github.com/modelcontextprotocol/servers",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "{{ALLOWED_DIRECTORY}}"
+      ],
+      "inputs": [
+        {
+          "key": "ALLOWED_DIRECTORY",
+          "label": "Folder the server may access",
+          "secret": false,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

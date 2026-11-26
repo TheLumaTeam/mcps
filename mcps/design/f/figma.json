@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "figma",
+  "name": "Figma",
+  "publisher": "Figma",
+  "description": "Read and edit Figma designs.",
+  "category": "design",
+  "docs_url": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Only clients in Figma's MCP catalog can connect."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.figma.com/mcp"
+    }
+  ]
+}

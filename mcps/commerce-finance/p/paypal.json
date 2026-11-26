@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "paypal",
+  "name": "PayPal",
+  "publisher": "PayPal",
+  "description": "Work with PayPal payments and invoices.",
+  "category": "commerce-finance",
+  "docs_url": "https://developer.paypal.com/ai-tools/mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "PayPal also documents a hosted server, but its /http URL returned 404 when checked, so it is not listed."
+  ],
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@paypal/mcp",
+        "--tools=all"
+      ],
+      "env": {
+        "PAYPAL_ACCESS_TOKEN": "{{PAYPAL_ACCESS_TOKEN}}",
+        "PAYPAL_ENVIRONMENT": "{{PAYPAL_ENVIRONMENT}}"
+      },
+      "inputs": [
+        {
+          "key": "PAYPAL_ACCESS_TOKEN",
+          "label": "PayPal access token",
+          "secret": true,
+          "required": true
+        },
+        {
+          "key": "PAYPAL_ENVIRONMENT",
+          "label": "SANDBOX or PRODUCTION",
+          "secret": false,
+          "required": true,
+          "default": "SANDBOX"
+        }
+      ]
+    }
+  ]
+}

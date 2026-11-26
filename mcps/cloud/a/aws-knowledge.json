@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "aws-knowledge",
+  "name": "AWS Knowledge",
+  "publisher": "AWS",
+  "description": "Search AWS documentation and guidance.",
+  "category": "cloud",
+  "docs_url": "https://github.com/awslabs/mcp/tree/main/src/aws-knowledge-mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Rate limited."
+  ],
+  "options": [
+    {
+      "id": "remote",
+      "label": "Hosted, no key",
+      "transport": "http",
+      "auth": "none",
+      "url": "https://knowledge-mcp.global.api.aws"
+    }
+  ]
+}

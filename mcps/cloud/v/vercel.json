@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "vercel",
+  "name": "Vercel",
+  "publisher": "Vercel",
+  "description": "Work with Vercel projects and deployments.",
+  "category": "cloud",
+  "docs_url": "https://vercel.com/docs/mcp",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.vercel.com"
+    }
+  ]
+}

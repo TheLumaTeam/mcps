@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "mixpanel",
+  "name": "Mixpanel",
+  "publisher": "Mixpanel",
+  "description": "Query Mixpanel analytics.",
+  "category": "analytics",
+  "docs_url": "https://docs.mixpanel.com/docs/mcp.md",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "EU and India accounts use different hosts."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.mixpanel.com/mcp"
+    }
+  ]
+}

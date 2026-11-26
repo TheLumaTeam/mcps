@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "box",
+  "name": "Box",
+  "publisher": "Box",
+  "description": "Search and work with files stored in Box.",
+  "category": "productivity",
+  "docs_url": "https://developer.box.com/tutorials/connect-an-agent-to-box.md",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "A Box admin must enable the integration."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.box.com"
+    }
+  ]
+}

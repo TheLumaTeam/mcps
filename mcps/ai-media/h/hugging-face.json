@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "hugging-face",
+  "name": "Hugging Face",
+  "publisher": "Hugging Face",
+  "description": "Search models, datasets and Spaces.",
+  "category": "ai-media",
+  "docs_url": "https://github.com/huggingface/hf-mcp-server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://huggingface.co/mcp",
+      "headers": {
+        "Authorization": "Bearer {{HF_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "HF_TOKEN",
+          "label": "Hugging Face token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://huggingface.co/mcp?login"
+    }
+  ]
+}

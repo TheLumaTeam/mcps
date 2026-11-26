@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "tavily",
+  "name": "Tavily",
+  "publisher": "Tavily",
+  "description": "Web search, extraction and crawling.",
+  "category": "web-search",
+  "docs_url": "https://docs.tavily.com/documentation/mcp",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "-y",
+        "tavily-mcp@latest"
+      ],
+      "env": {
+        "TAVILY_API_KEY": "{{TAVILY_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "TAVILY_API_KEY",
+          "label": "Tavily API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.tavily.com/mcp/"
+    }
+  ]
+}

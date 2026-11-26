@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "aws-documentation",
+  "name": "AWS Documentation",
+  "publisher": "AWS",
+  "description": "Read and search AWS documentation locally.",
+  "category": "cloud",
+  "docs_url": "https://github.com/awslabs/mcp/tree/main/src/aws-documentation-mcp-server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-documentation-mcp-server@latest"
+      ]
+    }
+  ]
+}

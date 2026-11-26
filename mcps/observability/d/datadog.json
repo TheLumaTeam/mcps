@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "datadog",
+  "name": "Datadog",
+  "publisher": "Datadog",
+  "description": "Query Datadog logs, metrics and monitors.",
+  "category": "observability",
+  "docs_url": "https://docs.datadoghq.com/mcp_server/setup.md",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Other Datadog sites use different hosts; add those manually. GovCloud is not supported."
+  ],
+  "options": [
+    {
+      "id": "token-us1",
+      "label": "Access token (US1)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.datadoghq.com/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer {{DATADOG_ACCESS_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "DATADOG_ACCESS_TOKEN",
+          "label": "Datadog access token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "token-eu1",
+      "label": "Access token (EU1)",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.datadoghq.eu/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer {{DATADOG_ACCESS_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "DATADOG_ACCESS_TOKEN",
+          "label": "Datadog access token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.datadoghq.com/v1/mcp"
+    }
+  ]
+}

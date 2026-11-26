@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "bigquery",
+  "name": "BigQuery",
+  "publisher": "Google Cloud",
+  "description": "Query and explore BigQuery datasets.",
+  "category": "databases",
+  "docs_url": "https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs the BigQuery API and MCP IAM roles."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://bigquery.googleapis.com/mcp"
+    }
+  ]
+}

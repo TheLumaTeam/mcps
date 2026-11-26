@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "asana",
+  "name": "Asana",
+  "publisher": "Asana",
+  "description": "Manage Asana tasks and projects.",
+  "category": "project-management",
+  "docs_url": "https://developers.asana.com/docs/using-asanas-mcp-server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.asana.com/v2/mcp"
+    }
+  ]
+}

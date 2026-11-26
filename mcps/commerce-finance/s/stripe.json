@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "stripe",
+  "name": "Stripe",
+  "publisher": "Stripe",
+  "description": "Work with Stripe customers, payments and docs.",
+  "category": "commerce-finance",
+  "docs_url": "https://docs.stripe.com/mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "From January 11, 2027 Stripe rejects full-access secret keys here; use an agent key."
+  ],
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.stripe.com",
+      "headers": {
+        "Authorization": "Bearer {{STRIPE_AGENT_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "STRIPE_AGENT_API_KEY",
+          "label": "Stripe agent API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.stripe.com"
+    }
+  ]
+}

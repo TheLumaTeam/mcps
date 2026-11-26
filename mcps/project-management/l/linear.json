@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "linear",
+  "name": "Linear",
+  "publisher": "Linear",
+  "description": "Find, create and update Linear issues and projects.",
+  "category": "project-management",
+  "docs_url": "https://linear.app/docs/mcp",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.linear.app/mcp",
+      "headers": {
+        "Authorization": "Bearer {{LINEAR_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "LINEAR_API_KEY",
+          "label": "Linear API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.linear.app/mcp"
+    }
+  ]
+}

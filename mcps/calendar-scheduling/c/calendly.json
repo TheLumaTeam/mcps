@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "calendly",
+  "name": "Calendly",
+  "publisher": "Calendly",
+  "description": "Manage Calendly scheduling.",
+  "category": "calendar-scheduling",
+  "docs_url": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.calendly.com"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "todoist",
+  "name": "Todoist",
+  "publisher": "Doist",
+  "description": "Manage Todoist tasks and projects.",
+  "category": "productivity",
+  "docs_url": "https://developer.todoist.com/api/v1/todoist-mcp.md",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://ai.todoist.net/mcp"
+    }
+  ]
+}

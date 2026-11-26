@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "brave-search",
+  "name": "Brave Search",
+  "publisher": "Brave",
+  "description": "Web search through the Brave Search API.",
+  "category": "web-search",
+  "docs_url": "https://github.com/brave/brave-search-mcp-server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@brave/brave-search-mcp-server",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "BRAVE_API_KEY": "{{BRAVE_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "BRAVE_API_KEY",
+          "label": "Brave Search API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

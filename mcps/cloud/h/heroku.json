@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "heroku",
+  "name": "Heroku",
+  "publisher": "Heroku",
+  "description": "Manage Heroku apps.",
+  "category": "cloud",
+  "docs_url": "https://devcenter.heroku.com/articles/heroku-mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "The vendor page (last updated 2025) calls this early development."
+  ],
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@heroku/mcp-server"
+      ],
+      "env": {
+        "HEROKU_API_KEY": "{{HEROKU_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "HEROKU_API_KEY",
+          "label": "Heroku authorization token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

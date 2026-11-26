@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "cal-com",
+  "name": "Cal.com",
+  "publisher": "Cal.com",
+  "description": "Manage Cal.com bookings, event types and availability.",
+  "category": "calendar-scheduling",
+  "docs_url": "https://cal.com/docs/mcp-server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "@calcom/cal-mcp@latest"
+      ],
+      "env": {
+        "CAL_API_KEY": "{{CAL_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "CAL_API_KEY",
+          "label": "Cal.com API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.cal.com/mcp"
+    }
+  ]
+}

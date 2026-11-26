@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "perplexity",
+  "name": "Perplexity",
+  "publisher": "Perplexity",
+  "description": "Search and research with Perplexity.",
+  "category": "web-search",
+  "docs_url": "https://docs.perplexity.ai/guides/mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Tool calls are billed to your API key."
+  ],
+  "options": [
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://api.perplexity.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer {{PERPLEXITY_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "PERPLEXITY_API_KEY",
+          "label": "Perplexity API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@perplexity-ai/mcp-server"
+      ],
+      "env": {
+        "PERPLEXITY_API_KEY": "{{PERPLEXITY_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "PERPLEXITY_API_KEY",
+          "label": "Perplexity API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://api.perplexity.ai/mcp"
+    }
+  ]
+}

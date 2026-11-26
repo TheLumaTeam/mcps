@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "atlassian",
+  "name": "Atlassian (Jira & Confluence)",
+  "publisher": "Atlassian",
+  "description": "Work with Jira issues and Confluence pages.",
+  "category": "project-management",
+  "docs_url": "https://github.com/atlassian/atlassian-mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "An org admin can enable API token auth. Its header format is not confirmed here."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "gmail",
+  "name": "Gmail",
+  "publisher": "Google",
+  "description": "Search, read and draft email in Gmail.",
+  "category": "communication",
+  "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs an OAuth client ID and secret that you create in Google Cloud.",
+    "Google Cloud's supported-products page labels this server Developer Preview."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://gmailmcp.googleapis.com/mcp/v1"
+    }
+  ]
+}

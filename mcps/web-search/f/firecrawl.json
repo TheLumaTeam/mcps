@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "firecrawl",
+  "name": "Firecrawl",
+  "publisher": "Firecrawl",
+  "description": "Search and scrape the web.",
+  "category": "web-search",
+  "docs_url": "https://docs.firecrawl.dev/mcp-server/keyless",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "keyless",
+      "label": "Keyless (daily limits)",
+      "transport": "http",
+      "auth": "none",
+      "url": "https://mcp.firecrawl.dev/v2/mcp"
+    },
+    {
+      "id": "api-key",
+      "label": "API key or token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.firecrawl.dev/v2/mcp",
+      "headers": {
+        "Authorization": "Bearer {{FIRECRAWL_API_KEY}}"
+      },
+      "inputs": [
+        {
+          "key": "FIRECRAWL_API_KEY",
+          "label": "Firecrawl API key",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.firecrawl.dev/v2/mcp-oauth"
+    }
+  ]
+}

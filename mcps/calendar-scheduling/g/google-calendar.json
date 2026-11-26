@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "google-calendar",
+  "name": "Google Calendar",
+  "publisher": "Google",
+  "description": "Read and manage Google Calendar events.",
+  "category": "calendar-scheduling",
+  "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Needs an OAuth client ID and secret that you create in Google Cloud.",
+    "Google Cloud's supported-products page labels this server Developer Preview."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://calendarmcp.googleapis.com/mcp/v1"
+    }
+  ]
+}

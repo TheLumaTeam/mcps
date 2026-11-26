@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "sentry",
+  "name": "Sentry",
+  "publisher": "Sentry",
+  "description": "Investigate Sentry issues and errors.",
+  "category": "observability",
+  "docs_url": "https://mcp.sentry.dev/",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.sentry.dev/mcp"
+    }
+  ]
+}

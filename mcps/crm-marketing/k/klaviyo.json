@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "klaviyo",
+  "name": "Klaviyo",
+  "publisher": "Klaviyo",
+  "description": "Work with Klaviyo campaigns and profiles.",
+  "category": "crm-marketing",
+  "docs_url": "https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "uvx",
+      "args": [
+        "klaviyo-mcp-server@latest"
+      ],
+      "env": {
+        "PRIVATE_API_KEY": "{{PRIVATE_API_KEY}}",
+        "READ_ONLY": "{{READ_ONLY}}"
+      },
+      "inputs": [
+        {
+          "key": "PRIVATE_API_KEY",
+          "label": "Klaviyo private API key",
+          "secret": true,
+          "required": true
+        },
+        {
+          "key": "READ_ONLY",
+          "label": "Read-only (true or false)",
+          "secret": false,
+          "required": true,
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.klaviyo.com/mcp"
+    }
+  ]
+}

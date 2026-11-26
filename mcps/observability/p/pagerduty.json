@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "pagerduty",
+  "name": "PagerDuty",
+  "publisher": "PagerDuty",
+  "description": "Work with PagerDuty incidents and services.",
+  "category": "observability",
+  "docs_url": "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "EU accounts use https://mcp.eu.pagerduty.com/mcp."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.pagerduty.com/mcp"
+    }
+  ]
+}

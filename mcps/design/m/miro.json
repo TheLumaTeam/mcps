@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "miro",
+  "name": "Miro",
+  "publisher": "Miro",
+  "description": "Work with Miro boards.",
+  "category": "design",
+  "docs_url": "https://developers.miro.com/docs/connecting-to-miro-mcp.md",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.miro.com/"
+    }
+  ]
+}

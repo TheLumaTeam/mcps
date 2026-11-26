@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "clickhouse",
+  "name": "ClickHouse",
+  "publisher": "ClickHouse",
+  "description": "Query ClickHouse, read-only by default.",
+  "category": "databases",
+  "docs_url": "https://github.com/ClickHouse/mcp-clickhouse",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp-clickhouse",
+        "--python",
+        "3.12",
+        "mcp-clickhouse"
+      ],
+      "env": {
+        "CLICKHOUSE_HOST": "{{CLICKHOUSE_HOST}}",
+        "CLICKHOUSE_USER": "{{CLICKHOUSE_USER}}",
+        "CLICKHOUSE_PASSWORD": "{{CLICKHOUSE_PASSWORD}}"
+      },
+      "inputs": [
+        {
+          "key": "CLICKHOUSE_HOST",
+          "label": "ClickHouse host",
+          "secret": false,
+          "required": true
+        },
+        {
+          "key": "CLICKHOUSE_USER",
+          "label": "User",
+          "secret": false,
+          "required": true
+        },
+        {
+          "key": "CLICKHOUSE_PASSWORD",
+          "label": "Password",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

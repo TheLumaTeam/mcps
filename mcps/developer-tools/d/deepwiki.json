@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "deepwiki",
+  "name": "DeepWiki",
+  "publisher": "Cognition",
+  "description": "Ask questions about public GitHub repositories.",
+  "category": "developer-tools",
+  "docs_url": "https://docs.devin.ai/work-with-devin/deepwiki-mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "Public repositories only."
+  ],
+  "options": [
+    {
+      "id": "remote",
+      "label": "Hosted, no key",
+      "transport": "http",
+      "auth": "none",
+      "url": "https://mcp.deepwiki.com/mcp"
+    }
+  ]
+}

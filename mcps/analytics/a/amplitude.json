@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "amplitude",
+  "name": "Amplitude",
+  "publisher": "Amplitude",
+  "description": "Query Amplitude product analytics.",
+  "category": "analytics",
+  "docs_url": "https://amplitude.com/docs/amplitude-ai/amplitude-mcp",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "EU accounts use https://mcp.eu.amplitude.com/mcp."
+  ],
+  "options": [
+    {
+      "id": "oauth",
+      "label": "Sign in (OAuth)",
+      "transport": "http",
+      "auth": "oauth",
+      "url": "https://mcp.amplitude.com/mcp"
+    }
+  ]
+}

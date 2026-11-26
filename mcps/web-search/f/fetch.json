@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "fetch",
+  "name": "Fetch",
+  "publisher": "Model Context Protocol",
+  "description": "Fetch web pages for the agent.",
+  "category": "web-search",
+  "docs_url": "https://github.com/modelcontextprotocol/servers",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "none",
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "bright-data",
+  "name": "Bright Data",
+  "publisher": "Bright Data",
+  "description": "Web data collection and scraping.",
+  "category": "web-search",
+  "docs_url": "https://docs.brightdata.com/products/mcp-server/remote/quickstart",
+  "verified_at": "2026-11-26",
+  "notes": [
+    "The hosted option puts the token in the URL; the local option does not."
+  ],
+  "options": [
+    {
+      "id": "local",
+      "label": "Run locally",
+      "transport": "stdio",
+      "auth": "api_key",
+      "command": "npx",
+      "args": [
+        "@brightdata/mcp"
+      ],
+      "env": {
+        "API_TOKEN": "{{API_TOKEN}}"
+      },
+      "inputs": [
+        {
+          "key": "API_TOKEN",
+          "label": "Bright Data API token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "api-key",
+      "label": "Hosted with token",
+      "transport": "http",
+      "auth": "api_key",
+      "url": "https://mcp.brightdata.com/mcp?token={{API_TOKEN}}",
+      "inputs": [
+        {
+          "key": "API_TOKEN",
+          "label": "Bright Data API token",
+          "secret": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}

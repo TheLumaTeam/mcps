@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "microsoft-learn",
+  "name": "Microsoft Learn",
+  "publisher": "Microsoft",
+  "description": "Search and fetch Microsoft documentation.",
+  "category": "developer-tools",
+  "docs_url": "https://learn.microsoft.com/en-us/training/support/mcp",
+  "verified_at": "2026-11-26",
+  "options": [
+    {
+      "id": "remote",
+      "label": "Hosted, no key",
+      "transport": "http",
+      "auth": "none",
+      "url": "https://learn.microsoft.com/api/mcp"
+    }
+  ]
+}
