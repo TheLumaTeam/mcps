@@ -22,6 +22,35 @@
     },
     {
       "schema_version": 1,
+      "id": "altworthy",
+      "name": "Altworthy",
+      "publisher": "Scheduled B.V.",
+      "description": "Find alternatives to Big Tech apps and compare ownership, prices and licenses with dated sources.",
+      "category": "web-search",
+      "docs_url": "https://altworthy.com/agents",
+      "verified_at": "2026-12-30",
+      "notes": [
+        "Public lookups can return up to 1,000 products a day per person or address. Submitting a product or correction and checking its status require OAuth."
+      ],
+      "options": [
+        {
+          "id": "public",
+          "label": "Search and compare without signing in",
+          "transport": "http",
+          "auth": "none",
+          "url": "https://altworthy.com/mcp"
+        },
+        {
+          "id": "contribute",
+          "label": "Sign in to submit a product or correction",
+          "transport": "http",
+          "auth": "oauth",
+          "url": "https://altworthy.com/mcp"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
       "id": "amplitude",
       "name": "Amplitude",
       "publisher": "Amplitude",
